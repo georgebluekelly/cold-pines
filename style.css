@@ -284,4 +284,3 @@ a{text-decoration-color:var(--accent);text-underline-offset:3px}
  body.hero-top .hero-img img{border:0;border-radius:0;height:100%;aspect-ratio:auto}
  body.hero-top .hero-img::after{display:block;border-radius:0;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 38%);mix-blend-mode:normal}
 }
-body.hero-top .hero-copy h2{color:#ff0 !important}
