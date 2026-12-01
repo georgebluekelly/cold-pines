@@ -286,3 +286,43 @@ a{text-decoration-color:var(--accent);text-underline-offset:3px}
 }
 
 .lib-seg{display:flex;gap:6px;padding:4px;margin:4px 0 16px;border:1px solid var(--line,#0002);border-radius:999px;width:max-content;max-width:100%}.lib-seg button{border:0;background:none;padding:9px 18px;border-radius:999px;font:600 14px inherit;color:inherit;cursor:pointer}.lib-seg button.on{background:#111;color:#fff}.lib-seg button span{opacity:.7;margin-left:4px}
+
+/* ---- Beta feedback (2026-12-01) ---- */
+/* hero carousel: swipeable, auto-advancing */
+.hero-slider{position:relative;margin-top:8px}
+.hero-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.hero-track::-webkit-scrollbar{display:none}
+.hero-track .hero{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;margin-top:0;min-width:0}
+a.hero-img{display:block;text-decoration:none;color:inherit}
+.hero-copy h2 a{text-decoration:none;color:inherit}
+.hero-copy h2 a:hover{color:var(--accent)}
+.hero-dots{display:flex;justify-content:center;gap:7px;margin:16px 0 0}
+.hero-dots i{width:7px;height:7px;border-radius:50%;background:var(--ink);opacity:.25;transition:all .25s}
+.hero-dots i.on{width:22px;border-radius:4px;opacity:1;background:var(--accent)}
+@media (max-width:640px),(hover:none) and (max-width:1180px){
+ body.hero-top .hero-slider{margin:0 calc(-1*clamp(14px,4vw,40px))}
+ body.hero-top .hero-img{margin:0}
+ body.hero-top .hero-copy{padding:0 clamp(14px,4vw,40px)}
+ body.hero-top .hero-dots{position:absolute;left:0;right:0;top:calc(var(--sat) + 78vw - 26px);margin:0}
+ body.hero-top .hero-dots i{background:#fff;opacity:.55}
+ body.hero-top .hero-dots i.on{background:#fff;opacity:1}
+}
+/* reader: tools above the image and title */
+.reader-top{max-width:var(--measure);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.reader-top .reader-tools{margin:0!important;max-width:none}
+/* bolder serif story titles */
+.reader h1,.hero-copy h2,.card h3,.page-heading h1{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;-webkit-text-stroke:.7px currentColor;paint-order:stroke fill}
+.reader h1{font-size:clamp(38px,6.4vw,68px);line-height:1.03}
+.article-body h2{-webkit-text-stroke:.45px currentColor}
+/* settings list: compact rows with icons */
+.profile-list{margin-top:6px}
+.profile-row{gap:12px;padding:11px 2px;justify-content:flex-start}
+.profile-row .pr-ico{flex:0 0 38px;height:38px;border-radius:11px;background:var(--bg2);display:grid;place-items:center;font-style:normal;color:var(--ink)}
+.profile-row .pr-ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.profile-row>span{flex:1;min-width:0}
+.profile-row b{font:600 16.5px/1.2 var(--sans)}
+.profile-row small{margin-top:2px;font-size:12.5px}
+.profile-row i{font-size:22px;line-height:1}
+.profile-signin{margin-top:22px}
+.profile-row{border-bottom-width:1px}
+.profile-list{border-top-width:1px}
