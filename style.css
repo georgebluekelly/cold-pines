@@ -357,7 +357,7 @@ body.hero-top .hero-slider{border-radius:0}
 .hero-slider .hero{position:relative;display:block;margin:0}
 .hero-slider .hero .hero-img{display:block;margin:0;border-radius:0;box-shadow:none;border:0;aspect-ratio:auto;height:clamp(480px,64vw,640px)}
 .hero-slider .hero .hero-img img{width:100%;height:100%;aspect-ratio:auto;border:0;border-radius:0;object-fit:cover}
-.hero-slider .hero .hero-img::after{display:block;border-radius:0;mix-blend-mode:normal;background:linear-gradient(180deg,rgba(0,0,0,.5) 0,transparent 22%,transparent 34%,rgba(0,0,0,.72) 66%,#000 94%)}
+.hero-slider .hero .hero-img::after{display:block;border-radius:0;mix-blend-mode:normal;background:linear-gradient(180deg,rgba(0,0,0,.5) 0,transparent 22%,transparent 30%,rgba(0,0,0,.6) 48%,rgba(0,0,0,.9) 66%,#000 86%)}
 .hero-slider .hero-copy{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:0 clamp(18px,4vw,48px) 46px;color:#f3ede2;max-width:760px;pointer-events:none}
 .hero-slider .hero-copy a,.hero-slider .hero-copy button{pointer-events:auto}
 .hero-slider .hero-copy .eyebrow{color:#f3ede2}
@@ -373,3 +373,5 @@ body.hero-top .hero-slider .hero-copy{padding:0 clamp(14px,4vw,40px) 46px}
 .hero-slider .hero-dots,body.hero-top .hero-slider .hero-dots{position:absolute;left:0;right:0;bottom:16px;top:auto;margin:0;z-index:4}
 .hero-slider .hero-dots i,body.hero-top .hero-dots i{background:#fff;opacity:.4}
 .hero-slider .hero-dots i.on,body.hero-top .hero-dots i.on{background:#fff;opacity:1}
+.hero-slider .image-label{display:none}
+.hero-slider .hero-copy .tag{color:#ff5a5f}
