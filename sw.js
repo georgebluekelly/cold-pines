@@ -1,5 +1,5 @@
 // Cold Pines service worker: caches the app shell and stories so the app opens offline.
-const V='cold-pines-20261201194414';
+const V='cold-pines-20261201194836';
 const SHELL=['./','index.html','style.css','fonts.css','app.js','art.js','story-layout.js','bar-hide.js','static-shim.js','data-stories.json','manifest.webmanifest','offline.html','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png',
 'fonts/Newsreader-normal-latin.woff2','fonts/Newsreader-italic-latin.woff2','fonts/DMSans-normal-latin.woff2','fonts/Caveat-normal-latin.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
