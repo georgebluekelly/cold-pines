@@ -1,7 +1,7 @@
 // Cold Pines service worker: caches the app shell and stories so the app opens offline.
-const V='cold-pines-20261201230121';
-const SHELL=['./','index.html','style.css','fonts.css','app.js','art.js','story-layout.js','bar-hide.js','static-shim.js','data-stories.json','manifest.webmanifest','offline.html','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png',
-'fonts/Newsreader-normal-latin.woff2','fonts/Newsreader-italic-latin.woff2','fonts/DMSans-normal-latin.woff2','fonts/Caveat-normal-latin.woff2'];
+const V='cold-pines-20261201230502';
+const SHELL=['./','index.html','style.css','fonts.css','fontprefs.js','app.js','art.js','story-layout.js','bar-hide.js','static-shim.js','data-stories.json','manifest.webmanifest','offline.html','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png',
+'fonts/Newsreader-normal-latin.woff2','fonts/Newsreader-italic-latin.woff2','fonts/DMSans-normal-latin.woff2','fonts/Caveat-normal-latin.woff2','fonts/YoungSerif-Regular.ttf'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
