@@ -2,7 +2,7 @@
  "stories": [
   {
    "id": "zodiac",
-   "title": "Paul Stine and Four Other Victims: The Zodiac’s Unread Message",
+   "title": "The Zodiac Killer",
    "deck": "In November 1969, the San Francisco Chronicle received a page of 340 symbols from the Zodiac killer. For decades, nobody could establish how to read it.",
    "category": "Murder cases",
    "year": 1969,
@@ -58,7 +58,7 @@
   },
   {
    "id": "btk-capture",
-   "title": "Nancy Fox and Nine Other Victims: The Name Inside the File",
+   "title": "The BTK Killer: Dennis Rader",
    "deck": "A disk sent to a Wichita television station carried references to a church and city government. Investigators had to establish whose ordinary life those words described.",
    "category": "Murder cases",
    "year": 2005,
@@ -98,7 +98,7 @@
   },
   {
    "id": "medgar-evers",
-   "title": "Medgar Evers: The Evidence That Waited Thirty Years",
+   "title": "The Assassination of Medgar Evers",
    "deck": "A rifle and a fingerprint pointed to a suspect within weeks of Medgar Evers’s murder. Why did his family have to keep pressing the case for three decades?",
    "category": "Murder cases",
    "year": 1963,
@@ -140,7 +140,7 @@
   },
   {
    "id": "lindbergh-kidnapping",
-   "title": "Charles Lindbergh Jr.: The Twenty-Dollar Gold Certificate",
+   "title": "The Lindbergh Kidnapping",
    "deck": "More than two years after twenty-month-old Charles Lindbergh Jr. was taken and killed, a ten-dollar certificate reached a bank with a vehicle’s licence number written on it.",
    "category": "Murder cases",
    "year": 1932,
@@ -181,7 +181,7 @@
    "time": 19
   },
   {
-   "title": "D. B. Cooper and the Money in the Sand",
+   "title": "D. B. Cooper Hijacking",
    "deck": "In 1980, an eight-year-old boy dug $5,800 out of the Columbia River sand. How had it ended up there?",
    "category": "Historical crime",
    "year": 1971,
@@ -224,71 +224,39 @@
   },
   {
    "id": "hollow-nickel",
-   "title": "The Nickel That Opened a Spy Case",
+   "title": "The Hollow Nickel Case",
    "deck": "A Brooklyn newsboy dropped a nickel and watched it split open. Inside was a tiny photograph covered in numbers.",
    "category": "Historical crime",
    "year": 1953,
    "country": "United States",
    "caseStatus": "Solved",
    "case_status": "Solved",
-   "body": "The nickel reached Jimmy among the payments he collected for his newspaper deliveries in Brooklyn on June 22, 1953. It felt too light, though it had passed into his hands as ordinary change. When it fell to the floor and split apart, a tiny photograph appeared inside, covered in numbers. Someone had made room within a five-cent coin for a message that was never meant to be read by the boy carrying it.[1]\n\nA detective brought the discovery to an FBI agent’s attention two days later, and on June 26 the coin reached the laboratory in Washington. The numbers were arranged in groups of five digits, carefully reduced to fit inside the nickel. Jimmy could not read them, and the agents who now had the photograph could not decipher them either. The coin had opened more easily than the message.[1]\n\nAgents worked back through the payments Jimmy had collected, asked novelty dealers about the coin and examined other unusual coins sent to the laboratory. None brought them to its owner or made the photograph readable. For almost four years, the agents had neither a readable message nor the person meant to receive it.[1]\n\n## The man who could read it\n\nIn May 1957, Reino Hayhanen went to the American embassy in Paris. He was a Soviet intelligence officer who had been working in the United States and had been ordered back to Moscow. Instead of completing that journey home, he offered to defect.[1]\n\nHayhanen helped the Americans decode the message and recognised the instructions as intended for him. He could also describe the handler he knew as Mark. The investigation now had someone who knew the man behind the cover name, and could explain the working life the coin had briefly exposed.[1][2]\n\nIn Brooklyn, Mark lived as Emil R. Goldfus, a photographer and artist. His real name was Vilyam Genrikhovich Fisher. He had entered the United States illegally through Canada in 1948 with an assignment that included obtaining information about military facilities and atomic research. The photographer’s ordinary identity had given him a place from which to carry on that other work for years.[2]\n\nHayhanen knew the methods by which Soviet officers concealed their messages, and he knew the man he had worked for. Once he began explaining both, the Americans could connect the hidden communication with the person conducting it.[1][2]\n\n## A name given in custody\n\nFisher was taken into custody in New York on June 21, 1957, and gave the name Rudolf Abel. It was another assumed identity, yet it became the name on the prosecution and the one that stayed attached to his case.[2][3]\n\nIn Fisher’s Brooklyn apartment, investigators found radios, cipher material and equipment for producing miniature photographic messages. A shaving brush had been adapted to conceal material, one more familiar object made to carry something its appearance did not disclose. The broken nickel was part of that practice, in which things could pass through ordinary hands without revealing the work hidden inside them.[2]\n\nThe case against Fisher also required the government to defend how it had obtained its evidence. Immigration officers had detained him under an administrative deportation warrant and searched his hotel room and possessions. An FBI agent later searched items Fisher had left behind. His lawyers challenged the prosecution’s use of material from those searches.[3]\n\nA jury convicted Fisher of conspiring to commit espionage in 1957, and he received thirty years in prison and a $3,000 fine. His challenge to the searches reached the Supreme Court. In March 1960, the Court upheld the conviction, accepting the searches in the circumstances of the case. The sentence still had decades to run, and the legal challenge had not brought him out of custody.[3]\n\n## Another government’s prisoner\n\nOn May 1 that year, Soviet forces shot down a U-2 reconnaissance aircraft. Francis Gary Powers, its American pilot, survived and was captured. The United States initially described a weather flight that had strayed off course, but the Soviet government held both the wreckage and the pilot.[4]\n\nPowers was convicted of spying. His captivity changed the possibilities for Fisher, whose imprisonment could now serve a purpose beyond punishment in an American prosecution. The United States held a Soviet intelligence officer, and the Soviet Union held an American pilot. The governments arranged to exchange their prisoners.[4]\n\nOn February 10, 1962, Fisher was traded for Powers at Glienicke Bridge between East and West Berlin, leaving American custody a little over four years after his arrest. American student Frederick Pryor was released separately as part of the same arrangement.[3][5]\n\nFisher returned to the Soviet Union and worked as a teacher until his death in 1971. In the United States, his case continued to bear the name he had given his captors. The man who had lived as Goldfus in Brooklyn and had been born Fisher was remembered there as Abel, an identity acquired at the moment his American life came apart.[2]",
-   "image": "media/hollow-nickel/cover.png",
+   "body": "On June 22, 1953, a fourteen-year-old newspaper boy named Jimmy Bozart was going door to door in Brooklyn collecting subscription money for the Brooklyn Eagle. At an apartment building at 3403 Foster Avenue, a customer paid him with a nickel. The coin felt too light. When he dropped it on the ground, it popped open. Inside was a piece of microfilm covered in numbers. [1]\n\nBozart told the daughter of a New York City police officer. The officer told a detective, and within two days the detective had told an FBI agent. The FBI would spend almost four years trying to find out where the coin came from and what the numbers meant. They solved it in 1957 only because a Soviet agent decided he did not want to go home. [1]\n\n## The coin\n\nFBI agent Louis Hahn took charge of the nickel and the microfilm. The coin was an odd object. The front, the side with the head on it, carried a date of 1948 and was made of the usual copper-nickel. The back had been minted at some point between October 1942 and the end of 1945. The account we followed dates it from the copper-silver alloys used in that period, when nickel was needed for the war effort. In other words, two coins had been put together to make one, with a hollow space between them. [1]\n\nThe microfilm held a series of numbers in groups of five digits. There were 21 groups in each of seven columns, and 20 groups in each of three more columns, making 207 groups in all. There was no key to explain them. [1]\n\nFor nearly four years the FBI did not find out where the nickel had come from or what the numbers said. The account we followed does not describe the steps the FBI took in that time. We say only that they did not succeed. [1]\n\n## A defector in Paris\n\nIn May 1957 a KGB agent named Reino Häyhänen, who also used the name Eugene Nicolai Mäki, defected. He had been working in the United States for some time and had been recalled to Moscow for good. He did not want to go. He defected in Paris, on his way back to Russia. [1]\n\nHäyhänen was able to tell the FBI what the nickel was. It was an item he had collected from a dead drop, a hidden place where one agent leaves something for another. He had accidentally spent the coin before he opened it. [1]\n\nHe also gave the FBI what it needed to crack the cipher. The message turned out to be one from the KGB in Moscow to Häyhänen himself, welcoming him to the United States and giving him instructions on setting himself up. [1]\n\n## The message\n\nThe deciphered text, as the account gives it, reads as follows. [1]\n\n\"We congratulate you on a safe arrival. We confirm the receipt of your letter to the address 'V repeat V' and the reading of letter number 1. For organization of cover, we gave instructions to transmit to you three thousand in local (currency). Consult with us prior to investing it in any kind of business, advising the character of this business. According to your request, we will transmit the formula for the preparation of soft film and news separately, together with (your) mother's letter. It is too early to send you the gammas. Encipher short letters, but the longer ones make with insertions. All the data about yourself, place of work, address, etc., must not be transmitted in one cipher message. Transmit insertions separately. The package was delivered to your wife personally. Everything is all right with the family. We wish you success. Greetings from the comrades. Number 1, 3rd of December.\" [1]\n\nIt is an ordinary message. It talks about money, a cover business, instructions on how to write letters, and family. Nothing in it describes a secret of state. That is the usual shape of messages like this. [1]\n\n## What Häyhänen told the FBI\n\nHäyhänen's code name was \"Vic\". He named a number of Soviet operatives in North America. They included Vitali G. Pavlov, a former Soviet embassy official in Ottawa, and Aleksandr Mikhaylovich Korotkov. They also included a U.S. Army sergeant, Roy Rhodes, code name \"Quebec\", who had once worked in the garage of the U.S. embassy in Moscow. The Soviets could control Rhodes because they held \"compromising materials\" about him. The account we followed does not say what the materials were. [1]\n\nMore importantly for the case, Häyhänen identified his two main contacts in New York. One was Mikhail Nikolaevich Svirin, a former United Nations employee who had gone back to the Soviet Union in October 1956 and could not be questioned or arrested. The other was William August Fisher, code name \"Mark\". Fisher was still in the United States. The account says he was mainly looking for information on the American atomic program and on U.S. Navy submarines. [1]\n\n## The arrest\n\nWith Häyhänen's help the FBI identified Fisher and arrested him in Brooklyn. He lived in a hotel room that also held a photo studio. The account lists what was found there: cameras and film for making microdots, cipher pads, cufflinks, a hollow shaving brush, shortwave radios and many trick containers. [1]\n\nFisher gave the authorities a different name, Rudolf Ivanovich Abel. He is known to history under that name. [1]\n\n## The trial\n\nAbel was tried in federal court in New York and indicted as a Soviet spy in October 1957 on three counts: conspiracy to transmit defense information to the Soviet Union, conspiracy to obtain defense information, and conspiracy to act in the United States as an agent of a foreign government without notifying the Secretary of State. [1]\n\nHäyhänen testified against him. On October 25, 1957, the jury found Abel guilty on all three counts. On November 15, Judge Mortimer W. Byers imposed three sentences to be served at the same time: thirty years in prison, ten years and a fine of $2,000, and five years and a fine of $1,000. [1]\n\n## The exchange\n\nOn February 10, 1962, after more than four years of his sentence, Abel was taken to Berlin and exchanged for Francis Gary Powers, the CIA pilot who had been shot down in a Lockheed U-2 and imprisoned in the Soviet Union. [1]\n\n## How the story has been told since\n\nThe case was dramatized several times. The 1959 film The FBI Story, starring James Stewart, was made with the personal supervision of the FBI director, J. Edgar Hoover. The account notes that the film compressed four years into a couple of weeks, changed the Brooklyn newspaper boy into a small clothes-cleaning shop in the Bronx and changed the nickel into a half dollar. A December 1962 episode of the Jack Webb series GE True was called \"The Wrong Nickel\". Steven Spielberg's 2015 film Bridge of Spies ends with the exchange of Abel and Powers. A 2016 episode of What History Forgot on the American Heroes Channel focused on Bozart's part in breaking the case. [1]\n\n## What is documented and what is not\n\nDocumented, according to the account we followed: the discovery of the coin on June 22, 1953, the microfilm with 207 groups of digits, Häyhänen's defection in May 1957, the arrest of Fisher, the conviction on October 25, 1957, the sentences and the exchange on February 10, 1962. [1]\n\nReported from Häyhänen: that the nickel was a dead-drop item he had spent by mistake, and the key to the cipher. Häyhänen was a defector who testified for the government, and we have only his account of how the coin got into circulation. [1]\n\nNot explained in what we read: what the FBI did between 1953 and 1957, who the customer was who paid Bozart with the coin, and how the hollow coin was made. The account gives the story of the boy's nickel with a gap of almost four years in the middle. [1]\n\nA note on how this account was put together. It follows a compiled public summary of the case. We have not read the FBI file or the trial record directly, and we cannot confirm individual claims beyond what that summary reports. [1][2]",
+   "image": "media/hollow-nickel/header.jpg",
    "photos": [
     {
-     "url": "media/hollow-nickel/cover.png",
-     "caption": "Conceptual artwork evoking 1950s Brooklyn. The figure and scene are invented; this is not an archival photograph of Jimmy Bozart or the discovery.",
-     "credit": "Cold Pines · AI-generated conceptual artwork",
+     "url": "media/hollow-nickel/header.jpg",
+     "caption": "Atmospheric header artwork generated for Cold Pines. It is not a photograph of the case, and no real person is depicted.",
+     "credit": "Cold Pines / AI-generated conceptual artwork",
      "sourceUrl": "#story/hollow-nickel",
-     "alt": "Conceptual artwork of an anonymous newspaper-delivery figure beside a rain-darkened Brooklyn stoop, where a small coin catches the light.",
+     "alt": "Atmospheric illustration for the story.",
      "layout": "wide",
      "afterParagraph": 0
-    },
-    {
-     "id": "hollow-nickel",
-     "url": "media/hollow-nickel/hollow-nickel.jpeg",
-     "caption": "The hollow nickel discovered in Brooklyn in 1953, shown in two halves.",
-     "credit": "FBI",
-     "sourceUrl": "https://www.fbi.gov/image-repository/hollow-nickel-large.jpeg/view",
-     "alt": "Black and white photograph of the two halves of a hollow nickel.",
-     "layout": "wide",
-     "afterParagraph": 0
-    },
-    {
-     "id": "coded-message",
-     "url": "media/hollow-nickel/coded-message.jpg",
-     "caption": "The coded microphotograph found inside the hollow nickel.",
-     "credit": "FBI",
-     "sourceUrl": "https://www.fbi.gov/image-repository/hollow-nickel-message.jpg/view",
-     "alt": "Rows of five-digit numbers in the coded message.",
-     "layout": "wide",
-     "afterParagraph": 1
     }
    ],
    "sources": [
     {
-     "label": "FBI: Hollow Nickel/Rudolf Abel",
-     "url": "https://www.fbi.gov/history/cases-and-criminals/hollow-nickel-rudolph-abel"
+     "label": "Wikipedia: Hollow Nickel Case",
+     "url": "https://en.wikipedia.org/wiki/Hollow_Nickel_Case"
     },
     {
-     "label": "FBI: Rudolf Abel and the Hollow Nickel Case — artifact history",
-     "url": "https://www.fbi.gov/history/artifacts/rudolph-abel-hollow-nickel-case"
-    },
-    {
-     "label": "U.S. Supreme Court: Abel v. United States, 362 U.S. 217 (1960)",
-     "url": "https://www.govinfo.gov/content/pkg/USREPORTS-362/pdf/USREPORTS-362-217.pdf"
-    },
-    {
-     "label": "U.S. Department of State: U-2 overflights and capture of Francis Gary Powers",
-     "url": "https://history.state.gov/milestones/1953-1960/u2-incident"
-    },
-    {
-     "label": "U.S. Department of State: February 10, 1962 prisoner exchange",
-     "url": "https://history.state.gov/historicaldocuments/frus1961-63v05/d153"
+     "label": "FBI: Rudolph Ivanovich Abel (Hollow Nickel Case) (not read directly for this story)",
+     "url": "https://www.fbi.gov/"
     }
    ],
    "sample": false,
    "status": "published",
-   "time": 4,
+   "time": 6,
    "created_at": "2026-11-05T00:00:00.000Z",
    "updated_at": "2026-11-05T00:00:00.000Z",
    "published_at": "2026-11-05T00:00:00.000Z",
@@ -298,7 +266,7 @@
   },
   {
    "id": "brinks-robbery",
-   "title": "The Robbery That Fell Apart Six Years Later",
+   "title": "The Great Brink's Robbery",
    "deck": "The Brink’s robbery was still underway when a buzzer sounded inside the depot. Someone was trying to get in, and the robbers had to decide what to do.",
    "category": "Historical crime",
    "year": 1950,
@@ -340,7 +308,7 @@
   },
   {
    "id": "gardner-heist",
-   "title": "Eighty-One Minutes Inside the Gardner Museum",
+   "title": "The Isabella Stewart Gardner Museum Heist",
    "deck": "Before dawn, two men in police uniforms asked to enter the Gardner Museum. The guard on duty opened the staff door.",
    "category": "Historical crime",
    "year": 1990,
@@ -382,7 +350,7 @@
   },
   {
    "id": "alcatraz-escape",
-   "title": "The Men Who Left Their Heads Behind",
+   "title": "The Alcatraz Escape of 1962",
    "deck": "At morning count, three men appeared to be asleep in their Alcatraz cells. A guard reached through the bars to wake one.",
    "category": "Historical crime",
    "year": 1962,
@@ -424,7 +392,7 @@
   },
   {
    "id": "sinatra-kidnapping",
-   "title": "The Ransom Between Two School Buses",
+   "title": "The Frank Sinatra Jr. Kidnapping",
    "deck": "Frank Sinatra Jr. was nineteen when two armed men came to his Lake Tahoe hotel room. Why had they followed him from city to city?",
    "category": "Historical crime",
    "year": 1963,
@@ -494,7 +462,7 @@
   },
   {
    "id": "morris-worm",
-   "title": "The Message That Couldn’t Get Through",
+   "title": "The Morris Worm",
    "deck": "On the night of November 2, 1988, computers began slowing down across the research network. Their operators did not yet know what was connecting them.",
    "category": "Historical crime",
    "year": 1988,
