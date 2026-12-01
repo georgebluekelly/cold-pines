@@ -332,3 +332,11 @@ a.hero-img{display:block;text-decoration:none;color:inherit}
 .audio-preview .wave{overflow:hidden;gap:2px}
 .audio-preview .wave i{flex:0 0 3px}
 @media (max-width:860px){.audio-band{grid-template-columns:minmax(0,1fr);gap:24px;padding:24px 20px}.audio-preview{padding:16px;gap:14px}.play-circle{flex-basis:46px;height:46px}.audio-band .solid{max-width:100%;white-space:normal;text-align:left}}
+
+/* reader tools: icon-only buttons */
+.reader-tools.icons{gap:10px}
+.reader-tools .ico{width:44px;height:44px;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center;font:700 14px var(--sans);color:var(--ink);border:1.5px solid var(--ink);background:transparent}
+.reader-tools .ico svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.reader-tools .ico[data-audio] svg{fill:currentColor}
+.reader-tools .ico.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.reader-tools .ico.on svg path:first-child{fill:currentColor}
