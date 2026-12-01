@@ -303,7 +303,7 @@ a.hero-img{display:block;text-decoration:none;color:inherit}
  body.hero-top .hero-slider{margin:0 calc(-1*clamp(14px,4vw,40px))}
  body.hero-top .hero-img{margin:0}
  body.hero-top .hero-copy{padding:0 clamp(14px,4vw,40px)}
- body.hero-top .hero-dots{position:absolute;left:0;right:0;top:calc(var(--sat) + 78vw - 26px);margin:0}
+ body.hero-top .hero-dots{position:absolute;left:auto;right:18px;top:calc(var(--sat) + 78vw - 30px);margin:0}
  body.hero-top .hero-dots i{background:#fff;opacity:.55}
  body.hero-top .hero-dots i.on{background:#fff;opacity:1}
 }
@@ -326,3 +326,9 @@ a.hero-img{display:block;text-decoration:none;color:inherit}
 .profile-signin{margin-top:22px}
 .profile-row{border-bottom-width:1px}
 .profile-list{border-top-width:1px}
+/* audio card must never spill off a phone screen */
+.audio-band{overflow:hidden;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.audio-band>*,.audio-preview>*{min-width:0}
+.audio-preview .wave{overflow:hidden;gap:2px}
+.audio-preview .wave i{flex:0 0 3px}
+@media (max-width:860px){.audio-band{grid-template-columns:minmax(0,1fr);gap:24px;padding:24px 20px}.audio-preview{padding:16px;gap:14px}.play-circle{flex-basis:46px;height:46px}.audio-band .solid{max-width:100%;white-space:normal;text-align:left}}
