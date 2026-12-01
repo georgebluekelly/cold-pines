@@ -834,6 +834,27 @@
    "created_at": "2026-12-01T18:56:14.026235+00:00",
    "updated_at": "2026-12-01T18:56:14.026235+00:00",
    "published_at": "2026-12-01T18:56:14.026235+00:00"
+  },
+  {
+   "id": "villisca-axe-murders",
+   "title": "The Villisca Axe Murders",
+   "deck": "Eight people, six of them children, were killed with an axe in a small Iowa house in June 1912. A minister was tried twice, a detective accused a hired killer, and the case was never settled.",
+   "category": "Unsolved Murders",
+   "year": 1912,
+   "country": "United States",
+   "caseStatus": "Unsolved",
+   "case_status": "Unsolved",
+   "body": "",
+   "image": "",
+   "photos": [],
+   "sources": [],
+   "sample": false,
+   "status": "draft",
+   "segments": [],
+   "time": 1,
+   "created_at": "2026-12-01T19:00:13.755017+00:00",
+   "updated_at": "2026-12-01T19:00:13.755017+00:00",
+   "published_at": "2026-12-01T19:00:13.755017+00:00"
   }
  ]
 }
