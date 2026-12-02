@@ -66,3 +66,12 @@
 @font-face{font-family:'Caslon Antique';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/CaslonAntique-Italic.ttf) format('truetype')}
 @font-face{font-family:'Caslon Antique';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/CaslonAntique-Bold.ttf) format('truetype')}
 @font-face{font-family:'Caslon Antique';font-style:italic;font-weight:700;font-display:swap;src:url(fonts/CaslonAntique-BoldItalic.ttf) format('truetype')}
+@font-face{font-family:'Kelmscott Roman';font-weight:400;font-display:swap;src:url(fonts/KelmscottRoman.ttf) format('truetype')}
+@font-face{font-family:'Kelmscott Roman';font-weight:700;font-display:swap;src:url(fonts/KelmscottRoman-Bold.ttf) format('truetype')}
+@font-face{font-family:'Typography Times';font-weight:400;font-display:swap;src:url(fonts/TypographyTimes.ttf) format('truetype')}
+@font-face{font-family:'Happy Times';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HappyTimes.woff2) format('woff2')}
+@font-face{font-family:'Happy Times';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/HappyTimes-Italic.woff2) format('woff2')}
+@font-face{font-family:'Nimbus Roman';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/NimbusRoman.otf) format('opentype')}
+@font-face{font-family:'Nimbus Roman';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/NimbusRoman-Italic.otf) format('opentype')}
+@font-face{font-family:'Nimbus Roman';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/NimbusRoman-Bold.otf) format('opentype')}
+@font-face{font-family:'Nimbus Roman';font-style:italic;font-weight:700;font-display:swap;src:url(fonts/NimbusRoman-BoldItalic.otf) format('opentype')}
