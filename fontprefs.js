@@ -3,6 +3,7 @@ const FONTS={
 'Newsreader':'"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif',
 'DM Sans':'"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif',
 'Young Serif':'"Young Serif",Georgia,serif',
+'Caslon Antique':'"Caslon Antique",Georgia,serif',
 'Caveat':'"Caveat","Segoe Script",cursive',
 'Georgia':'Georgia,"Times New Roman",serif',
 'System sans':'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif',
@@ -18,13 +19,16 @@ r.setProperty('--app-scale',p.appSize/100);r.setProperty('--head-scale',p.headSi
 function save(){try{localStorage.setItem('cp-fonts',JSON.stringify(p))}catch{}apply()}
 const opts=v=>Object.keys(FONTS).map(n=>`<option${n===v?' selected':''}>${n}</option>`).join('');
 const sel=(k,t)=>`<label>${t}<select data-fk="${k}">${opts(p[k])}</select></label>`;
-const rng=(k,t)=>`<label><span>${t} · <b data-fv="${k}">${p[k]}%</b></span><input type="range" min="80" max="150" step="5" value="${p[k]}" data-fr="${k}"></label>`;
+const grp=(k,sk,t,sample)=>`<div class="fs-card"><div class="fs-top"><span class="fs-t">${t}</span><div class="fs-step"><button data-fm="${sk}" aria-label="Smaller ${t}">−</button><b data-fv="${sk}">${p[sk]}%</b><button data-fp="${sk}" aria-label="Larger ${t}">+</button></div></div><select data-fk="${k}" aria-label="${t} font">${opts(p[k])}</select><div class="fs-prev" data-pv="${k}" style="font-family:${FONTS[p[k]]}">${sample}</div></div>`;
 window.CPFonts={apply,
-panel(){return `<div class="fontset"><h3>Fonts &amp; text size</h3>${sel('app','App font')}${sel('head','Heading font')}${sel('read','Reader font')}<div class="fs-row"><label style="min-width:180px">Use one font everywhere<select data-fall><option value="">Choose a font…</option>${Object.keys(FONTS).map(n=>`<option>${n}</option>`).join('')}</select></label></div>${rng('appSize','App text size')}${rng('headSize','Heading size')}${rng('readSize','Story text size')}<p class="fs-sample">The quick brown fox, set in your chosen fonts.</p><div class="fs-row"><button data-freset>Reset to default</button></div></div>`},
+panel(){return `<div class="fontset"><div class="fs-card fs-all"><span class="fs-t">One font for everything</span><select data-fall><option value="">Choose a font…</option>${Object.keys(FONTS).map(n=>`<option>${n}</option>`).join('')}</select></div>${grp('app','appSize','App','Menus, buttons and labels')}${grp('head','headSize','Headings','The Long Dark Road')}${grp('read','readSize','Story text','The call came in a little after midnight.')}<div class="fs-row"><button data-freset>Reset to default</button></div></div>`},
 bind(root){const q=s=>root.querySelectorAll(s);
-q('[data-fk]').forEach(e=>e.onchange=()=>{p[e.dataset.fk]=e.value;save()});
-q('[data-fall]').forEach(e=>e.onchange=()=>{if(!e.value)return;p.app=p.head=p.read=e.value;save();q('[data-fk]').forEach(x=>x.value=e.value)});
-q('[data-fr]').forEach(e=>e.oninput=()=>{p[e.dataset.fr]=+e.value;root.querySelector(`[data-fv="${e.dataset.fr}"]`).textContent=e.value+'%';save()});
+const pv=k=>q(`[data-pv="${k}"]`).forEach(e=>e.style.fontFamily=FONTS[p[k]]);
+q('[data-fk]').forEach(e=>e.onchange=()=>{p[e.dataset.fk]=e.value;save();pv(e.dataset.fk)});
+q('[data-fall]').forEach(e=>e.onchange=()=>{if(!e.value)return;p.app=p.head=p.read=e.value;save();q('[data-fk]').forEach(x=>x.value=e.value);['app','head','read'].forEach(pv)});
+const step=(k,d)=>{p[k]=Math.max(80,Math.min(150,p[k]+d));q(`[data-fv="${k}"]`).forEach(x=>x.textContent=p[k]+'%');save()};
+q('[data-fm]').forEach(e=>e.onclick=()=>step(e.dataset.fm,-5));
+q('[data-fp]').forEach(e=>e.onclick=()=>step(e.dataset.fp,5));
 q('[data-freset]').forEach(e=>e.onclick=()=>{p=Object.assign({},DEF);save();location.reload()})}};
 apply();
 })();

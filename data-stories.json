@@ -62,7 +62,9 @@
     "investigation",
     "historical",
     "serial-killer"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "btk-capture",
@@ -106,7 +108,9 @@
     "murder",
     "investigation",
     "serial-killer"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "medgar-evers",
@@ -152,7 +156,9 @@
     "murder",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "lindbergh-kidnapping",
@@ -200,7 +206,9 @@
     "investigation",
     "historical",
     "kidnapping"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "title": "D. B. Cooper",
@@ -249,7 +257,9 @@
     "investigation",
     "historical",
     "fraud"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "hollow-nickel",
@@ -295,7 +305,9 @@
     "fbi",
     "historical",
     "fraud"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "brinks-robbery",
@@ -341,7 +353,9 @@
     "fbi",
     "historical",
     "heist"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "gardner-heist",
@@ -390,7 +404,9 @@
     "investigation",
     "historical",
     "heist"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "alcatraz-escape",
@@ -437,7 +453,9 @@
     "cold-case",
     "fbi",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "sinatra-kidnapping",
@@ -486,7 +504,9 @@
    "tags": [
     "historical",
     "kidnapping"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "morris-worm",
@@ -528,7 +548,9 @@
    "tags": [
     "fraud",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "black-dahlia",
@@ -575,7 +597,9 @@
     "fbi",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "jonbenet-ramsey",
@@ -622,7 +646,9 @@
     "fbi",
     "investigation",
     "kidnapping"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "hoffa-disappearance",
@@ -669,7 +695,9 @@
     "fbi",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "dyatlov-pass",
@@ -715,7 +743,9 @@
     "investigation",
     "historical",
     "mystery"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "jack-the-ripper",
@@ -762,7 +792,9 @@
     "investigation",
     "historical",
     "serial-killer"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "amelia-earhart",
@@ -807,7 +839,9 @@
     "unsolved",
     "cold-case",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "mary-celeste",
@@ -852,7 +886,9 @@
     "unsolved",
     "cold-case",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "chicago-tylenol-murders",
@@ -898,7 +934,9 @@
     "cold-case",
     "fbi",
     "investigation"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "somerton-man-tamam-shud",
@@ -944,7 +982,9 @@
     "cold-case",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "villisca-axe-murders",
@@ -990,7 +1030,9 @@
     "cold-case",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "golden-state-killer",
@@ -1036,7 +1078,9 @@
     "historical",
     "serial-killer",
     "cold-case"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "roanoke-lost-colony",
@@ -1081,7 +1125,9 @@
     "unsolved",
     "cold-case",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "elisa-lam-cecil-hotel",
@@ -1124,7 +1170,9 @@
    "tags": [
     "unsolved",
     "mystery"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "lizzie-borden-murders",
@@ -1170,7 +1218,9 @@
     "cold-case",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "hinterkaifeck-murders",
@@ -1216,7 +1266,9 @@
     "cold-case",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "max-headroom-broadcast-intrusion",
@@ -1261,7 +1313,9 @@
     "cold-case",
     "mystery",
     "fraud"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "beaumont-children",
@@ -1309,7 +1363,9 @@
     "investigation",
     "historical",
     "kidnapping"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "isdal-woman",
@@ -1355,7 +1411,9 @@
     "investigation",
     "historical",
     "mystery"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "lord-lucan",
@@ -1402,7 +1460,9 @@
     "cold-case",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "boston-strangler",
@@ -1448,7 +1508,9 @@
     "unsolved",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "yuba-county-five",
@@ -1494,7 +1556,9 @@
     "cold-case",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": false,
+   "pick": true
   },
   {
    "id": "unabomber",
@@ -1539,7 +1603,9 @@
     "serial-killer",
     "fbi",
     "investigation"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "tara-calico",
@@ -1584,7 +1650,9 @@
     "unsolved",
     "cold-case",
     "investigation"
-   ]
+   ],
+   "original": false,
+   "pick": false
   },
   {
    "id": "bermuda-triangle",
@@ -1629,7 +1697,9 @@
     "unsolved",
     "historical",
     "mystery"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "ted-bundy",
@@ -1675,7 +1745,9 @@
     "disappearance",
     "investigation",
     "kidnapping"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "manson-family-murders",
@@ -1719,7 +1791,9 @@
     "murder",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "jeffrey-dahmer",
@@ -1759,7 +1833,9 @@
     "murder",
     "serial-killer",
     "investigation"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "john-wayne-gacy",
@@ -1801,7 +1877,9 @@
     "disappearance",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "natalee-holloway-disappearance",
@@ -1843,7 +1921,9 @@
     "unsolved",
     "fbi",
     "investigation"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "son-of-sam",
@@ -1884,7 +1964,9 @@
     "serial-killer",
     "investigation",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "h-h-holmes",
@@ -1928,7 +2010,9 @@
     "murder",
     "serial-killer",
     "historical"
-   ]
+   ],
+   "original": true,
+   "pick": false
   },
   {
    "id": "leopold-and-loeb",
@@ -1968,7 +2052,9 @@
     "murder",
     "historical",
     "kidnapping"
-   ]
+   ],
+   "original": false,
+   "pick": true
   }
  ]
 }
